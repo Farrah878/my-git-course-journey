@@ -1,0 +1,43 @@
+GIT & GITHUB LEARNING JOURNEY
+
+During this course, I learned how Git and GitHub help developers manage projects and work together.
+
+1. Introduction to Git:
+I learned that Git is a Version Control System used to track changes in files and projects.
+
+2. GitHub:
+I learned that GitHub is an online platform where developers can store repositories and collaborate with others.
+
+3. Basic Git Commands:
+I practiced commands such as:
+- git init
+- git status
+- git add
+- git commit
+- git log
+- git diff
+
+4. Working with Branches:
+I learned how to create, switch, and manage branches using:
+- git branch
+- git checkout
+- git switch
+- git merge
+
+5. Remote Repositories:
+I learned how to connect local repositories to GitHub and transfer changes using:
+- git remote
+- git clone
+- git push
+- git pull
+
+6. GitHub Collaboration:
+I learned about Forks, Pull Requests, and how developers contribute to other repositories.
+
+7. Merge Conflicts:
+I learned why merge conflicts happen when different branches modify the same parts of a file, and how to resolve them manually.
+
+8. Other Git Concepts:
+I practiced using git stash, .gitignore, and viewing commit history.
+
+Overall, this course helped me understand version control and how to manage projects and collaborate using Git and GitHub.
